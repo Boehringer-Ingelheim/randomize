@@ -1,2 +1,5 @@
 ^LICENSE\.md$
+^README\.md$
 ^\.lintr$
+^\.gitignore$
+^\.git$

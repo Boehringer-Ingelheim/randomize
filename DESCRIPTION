@@ -5,8 +5,8 @@ Version: 1.0.0
 Authors@R: c(
     person(given = "Louis", family = "Bour", role = "aut"),
     person(given = "Ivo", family = "Marek", role = c("aut", "cre"), email = "ivo.marek.ext@boehringer-ingelheim.com"))
-Description: This tool is used for randomization of clinical trials. It includes
-    multiple sophisticated randomization methods.
+Description: This package is used for randomization of clinical trials. It
+    includes multiple sophisticated randomization methods.
 License: Apache License (>= 2)
 Encoding: UTF-8
 Depends: R (>= 4.5.0)

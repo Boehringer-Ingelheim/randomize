@@ -1,7 +1,7 @@
 Package: randomize
 Type: Package
 Title: Clinical Trials Randomization
-Version: 1.0.0
+Version: 0.1.0
 Authors@R: c(
     person(given = "Louis", family = "Bour", role = "aut"),
     person(given = "Ivo", family = "Marek", role = c("aut", "cre"), email = "ivo.marek.ext@boehringer-ingelheim.com"))

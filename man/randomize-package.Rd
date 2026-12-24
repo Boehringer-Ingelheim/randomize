@@ -55,4 +55,13 @@ unequal allocations. \emph{Contemporary clinical trials}, \strong{43},
 209-216.
 https://doi.org/10.1016/j.cct.2015.06.008
 }
+\author{
+\strong{Maintainer}: Ivo Marek \email{ivo.marek.ext@boehringer-ingelheim.com}
+
+Authors:
+\itemize{
+  \item Louis Bour
+}
+
+}
 \keyword{internal}

@@ -1,20 +1,23 @@
 Package: randomize
 Type: Package
 Title: Clinical Trials Randomization
-Version: 2.0.0
-Author: Louis Bour, Ivo Marek
-Maintainer: Ivo Marek <ivo.marek.ext@boehringer-ingelheim.com>
+Version: 1.0.0
+Authors@R: c(
+    person(given = "Louis", family = "Bour", role = "aut"),
+    person(given = "Ivo", family = "Marek", role = c("aut", "cre"), email = "ivo.marek.ext@boehringer-ingelheim.com"))
 Description: This tool is used for randomization of clinical trials. It includes
     multiple sophisticated randomization methods.
 License: Apache License (>= 2)
 Encoding: UTF-8
-Depends: R (>= 4.5.1)
+Depends: R (>= 4.5.0)
 Imports:
     arrangements (>= 1.1.9),
     bit64 (>= 4.6.0),
     R6 (>= 2.6.1),
     rlang,
     utils
+Suggests: 
+    testthat (>= 3.0.0)
 RoxygenNote: 7.3.3
 Collate:
     'rand.R'
@@ -28,3 +31,4 @@ Collate:
     'randomize-overview.R'
     'randomize-package.R'
     'rpbd.R'
+Config/testthat/edition: 3

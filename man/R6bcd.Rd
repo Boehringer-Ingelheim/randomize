@@ -16,7 +16,7 @@ the imbalance \eqn{\Delta_i = N_i \cdot \sum_{j \in I} a_j - a_i \cdot
 \sum_{j \in I} N_j} for each \eqn{i \in I}. 2. If \eqn{\Delta_i < 0} assign
 \eqn{p} to \eqn{w_i}; if \eqn{\Delta_i > 0} assign \eqn{1-p} to \eqn{w_i};
 otherwise assign \eqn{a_i \,/\, \sum_{j \in I} a_j} to \eqn{w_i}. 3. Draw a
-random \eqn{X \in I} with proability distribution \eqn{\{w_i: i \in I\}}.
+random \eqn{X \in I} with probability distribution \eqn{\{w_i: i \in I\}}.
 }
 \references{
 Efron, B. (1971). Forcing a sequential experiment to be balanced.

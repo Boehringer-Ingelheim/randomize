@@ -16,7 +16,7 @@ imbalance. Moreover, let \eqn{N_t \in \mathbb{N}_0 \times
 The randomization procedure is as follows. Let \eqn{Y} denote the current
 treatment sequence. 1. Calculate the imbalance \eqn{\Delta = N_{t,1} -
 N_{t,2}}. 2. If \eqn{|\Delta| < c} draw \eqn{X \in \{1,2\}} with
-probabiltiy \eqn{\mathbb{P}(X = 1) = \mathbb{P}(X = 2) = 1/2} and attach
+probability \eqn{\mathbb{P}(X = 1) = \mathbb{P}(X = 2) = 1/2} and attach
 \eqn{X} to \eqn{Y}. Otherwise, attach \eqn{X=1} or \eqn{X=2} to \eqn{Y} when
 \eqn{\Delta = -c} or \eqn{\Delta = c}, respectively.
 }

@@ -21,7 +21,7 @@
 #' \eqn{w_i}; if \eqn{\Delta_i = -b} assign \eqn{1} to \eqn{w_i}; if
 #' \eqn{\Delta_i = b} assign \eqn{0} to \eqn{w_i}; otherwise assign
 #' \eqn{a_i \,/\, \sum_{j \in I} a_j} to \eqn{w_i}. 3. Draw a
-#' random \eqn{X \in I} with proability distribution \eqn{\{w_i: i \in I\}}.
+#' random \eqn{X \in I} with probability distribution \eqn{\{w_i: i \in I\}}.
 #'
 #' @family randomization procedures
 #'

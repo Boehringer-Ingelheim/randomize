@@ -36,7 +36,7 @@ calculated.
 The randomization procedure is as follows. Let \eqn{Y} denote the current
 treatment sequence. 1. For the current allocation distribution
 \eqn{N_t \in V_t} the set \eqn{S=\{m \in V_{t+1}: (N_t,m) \in E_{t+1}\}} is
-built. 2. Draw \eqn{N_{t+1} \in S} with proability distribution \eqn{(w(n)
+built. 2. Draw \eqn{N_{t+1} \in S} with probability distribution \eqn{(w(n)
  \,/\, \sum_{m \in S} w(m) : n \in S)}. 3. Attach \eqn{X = 1} to \eqn{Y}
 when \eqn{N_{t+1,1} - N_{t,1}} equals one and \eqn{X = 2} otherwise.
 }

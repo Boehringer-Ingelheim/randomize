@@ -12,11 +12,11 @@ treatments \eqn{K \in \mathbb{N}}. Moreover, let \eqn{a_i \in \mathbb{Q}}
 denote the user-specified allocation ratio factor for treatment
 \eqn{i \in I}. The actual allocation ratio factor is denoted by
 \eqn{w_i = \alpha \cdot a_i} where \eqn{\alpha} is the total mass of the urn.
-The set of treatmens with positive actual allocation ratio is
+The set of treatments with positive actual allocation ratio is
 \eqn{J = \{i \in I: w_i > 0\}}.
 
 The procedure is as follows. 1. Draw a random number \eqn{X \in J}
-with proability distribution \eqn{\{w_i/\sum_J{w_j}: i \in J\}}. 2.
+with probability distribution \eqn{\{w_i/\sum_J{w_j}: i \in J\}}. 2.
 Append \eqn{X} to the randomization sequence. 3. The actual allocation ratio
 factors are updated: \eqn{w_i = w_i + a_i} for \eqn{i \in I} and
 \eqn{w_X = w_X - \sum_I{a_j}}.

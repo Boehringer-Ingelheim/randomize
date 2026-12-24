@@ -20,7 +20,7 @@ assign \eqn{p} to \eqn{w_i}; if \eqn{0 < \Delta_i < b} assign \eqn{1-p} to
 \eqn{w_i}; if \eqn{\Delta_i = -b} assign \eqn{1} to \eqn{w_i}; if
 \eqn{\Delta_i = b} assign \eqn{0} to \eqn{w_i}; otherwise assign
 \eqn{a_i \,/\, \sum_{j \in I} a_j} to \eqn{w_i}. 3. Draw a
-random \eqn{X \in I} with proability distribution \eqn{\{w_i: i \in I\}}.
+random \eqn{X \in I} with probability distribution \eqn{\{w_i: i \in I\}}.
 }
 \references{
 Yung-Pin, C. (1999). Biased coin design with imbalance tolerance.

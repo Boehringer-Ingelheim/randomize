@@ -17,7 +17,7 @@ Moreover, let \eqn{(n_1, n_2, \ldots, n_K)} denote the current allocation
 distribution.
 
 The procedure is as follows. 1. Draw a random number \eqn{X \in I}
-with proability distribution \eqn{\{(\lambda \cdot a_j - n_j) /
+with probability distribution \eqn{\{(\lambda \cdot a_j - n_j) /
 (\lambda \cdot \sum_I{a_i} - \sum_I{n_i}): j \in I\}}.
 2. Append \eqn{X} to the randomization sequence and increase
 \eqn{n_X} by one. 3. When \eqn{n_i \geq a_i} for all \eqn{i \in I},
